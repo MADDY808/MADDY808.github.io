@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madhavan V | Portfolio</title>
+  <meta name="description" content="Portfolio of Madhavan V, ECE undergraduate: software, web development, embedded systems and PCB design.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="#home" aria-label="Madhavan V, home">M<span>V</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HOME -->
+    <section id="home" class="hero wrap">
+      <div class="hero-text">
+        <p class="role">Aspiring System Engineer, ECE Undergraduate</p>
+        <h1>Madhavan V</h1>
+        <p class="tagline">I build software. I build hardware. <strong>I make them work together.</strong></p>
+        <p class="lead">My projects include a responsive website, a pesticide sensor, a LiDAR traffic system and a smart crutch.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View projects</a>
+          <a class="button" href="assets/Madhavan_V_Resume.pdf" download>Download resume</a>
+        </div>
+        <ul class="links">
+          <li><a href="https://github.com/MADDY808" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/madhavan-v-587907292/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="mailto:Madhavanm076@gmail.com">Email</a></li>
+        </ul>
+      </div>
+      <div class="portrait">
+        <img src="assets/madhavan.webp" width="2000" height="2000" alt="Portrait of Madhavan V in a black suit and glasses">
+      </div>
+      <dl class="facts">
+        <div><dt>Smart India Hackathon 2025</dt><dd>Finalist</dd></div>
+        <div><dt>Projects built</dt><dd>4</dd></div>
+        <div><dt>CGPA in B.E. ECE</dt><dd>8.14</dd></div>
+        <div><dt>Computer Science, Class 12</dt><dd>99/100</dd></div>
+      </dl>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="wrap split">
+        <h2>About me</h2>
+        <div class="prose">
+          <p>I am an Electronics and Communication Engineering student at Sri Sairam Engineering College, Chennai. My work covers both sides of a system: the hardware that measures the real world and the software that makes the result useful.</p>
+          <p>I am looking for a System Engineer role where I can apply Java, SQL and web development, together with the testing and debugging habits I learned from building hardware.</p>
+          <h3>Hardware &amp; IoT Intern, Spark Invotech Private Limited</h3>
+          <ul>
+            <li>Integrated sensors, microcontrollers and communication modules for real-time monitoring and automation.</li>
+            <li>Designed and tested PCB layouts, focusing on component placement, circuit optimization and reliability.</li>
+            <li>Assisted engineers with circuit debugging, prototyping and system validation.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <div class="skill-groups">
+          <div>
+            <h3>Software</h3>
+            <dl>
+              <div><dt>Programming</dt><dd>Java, Data Structures &amp; Algorithms</dd></div>
+              <div><dt>Database</dt><dd>SQL</dd></div>
+              <div><dt>Web development</dt><dd>HTML5, CSS3, JavaScript, React.js</dd></div>
+              <div><dt>Tools</dt><dd>Git, GitHub, VS Code, MATLAB</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h3>Hardware</h3>
+            <dl>
+              <div><dt>PCB design</dt><dd>EasyEDA, schematic design, PCB layout, component selection, PCB debugging</dd></div>
+              <div><dt>Embedded systems</dt><dd>ESP32, ESP32-S3, RP2040, Arduino, Arduino IDE</dd></div>
+              <div><dt>Interfaces</dt><dd>GPIO, PWM, ADC, UART, I2C, SPI</dd></div>
+              <div><dt>Sensors</dt><dd>LiDAR, IMU, load cells, UV sensing</dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="soft"><strong>Working with people:</strong> problem solving, team collaboration, leadership, agile teamwork</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS: <details> opens and closes by itself, no JavaScript needed -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="hint">Select a project to see its overview.</p>
+        <div class="cards">
+          <details class="card">
+            <summary>
+              <span class="type">Software</span>
+              <h3>M&amp;M Dryfruits &amp; Seeds Website</h3>
+            </summary>
+            <dl>
+              <div><dt>Application</dt><dd>Online product showcase for a dry fruits and seeds brand</dd></div>
+              <div><dt>Core concept</dt><dd>Interactive multi-page website without JavaScript</dd></div>
+              <div><dt>Skills used</dt><dd>Responsive web design, page layout, CSS animation</dd></div>
+              <div><dt>Tools and technologies</dt><dd>HTML5, CSS3, Flexbox, CSS Grid</dd></div>
+            </dl>
+          </details>
+          <details class="card">
+            <summary>
+              <span class="type">Hardware and firmware</span>
+              <h3>UV Sensor for Pesticide Detection</h3>
+            </summary>
+            <dl>
+              <div><dt>Application</dt><dd>Portable screening of vegetable wash water for pesticides</dd></div>
+              <div><dt>Core concept</dt><dd>UV absorbance sensing</dd></div>
+              <div><dt>Skills used</dt><dd>Embedded systems, PCB design, analog circuit design, firmware, testing</dd></div>
+              <div><dt>Tools and technologies</dt><dd>EasyEDA, Arduino IDE, ESP32, RP2040, ADS1115</dd></div>
+            </dl>
+          </details>
+          <details class="card">
+            <summary>
+              <span class="type">Hardware and algorithms</span>
+              <h3>Road Traffic Management System</h3>
+            </summary>
+            <dl>
+              <div><dt>Application</dt><dd>Road monitoring for safer roads and smoother traffic</dd></div>
+              <div><dt>Core concept</dt><dd>Real-time object detection and classification</dd></div>
+              <div><dt>Skills used</dt><dd>Embedded systems, sensor integration, algorithm development</dd></div>
+              <div><dt>Tools and technologies</dt><dd>LiDAR</dd></div>
+            </dl>
+          </details>
+          <details class="card">
+            <summary>
+              <span class="type">Hardware and IoT</span>
+              <h3>Smart Auxiliary Crutch</h3>
+            </summary>
+            <dl>
+              <div><dt>Application</dt><dd>Safer walking support for people with limited mobility</dd></div>
+              <div><dt>Core concept</dt><dd>Fall detection, gait analysis and posture monitoring</dd></div>
+              <div><dt>Skills used</dt><dd>Embedded systems, sensor interfacing, IoT</dd></div>
+              <div><dt>Tools and technologies</dt><dd>ESP32-S3, IMU sensors, load cells</dd></div>
+            </dl>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="wrap">
+        <h2>Education</h2>
+        <ol class="education">
+          <li>
+            <p class="when">2023 – Present</p>
+            <div>
+              <h3>B.E. Electronics and Communication Engineering</h3>
+              <p>Sri Sairam Engineering College, Chennai</p>
+              <p>Coursework: Data Structures &amp; Algorithms, Web Development, Data Analytics, Electronics and Embedded Systems</p>
+            </div>
+            <p class="score">8.14 <span>CGPA</span></p>
+          </li>
+          <li>
+            <p class="when">March 2023</p>
+            <div>
+              <h3>Higher Secondary (Class 12)</h3>
+              <p>Deva Annai Matric. Hr. Sec. School, Tamil Nadu State Board</p>
+              <ul class="marks">
+                <li class="top">Computer Science <b>99</b></li>
+                <li>Physics <b>93</b></li><li>Chemistry <b>92</b></li><li>Mathematics <b>89</b></li><li>English <b>86</b></li><li>Tamil <b>77</b></li>
+              </ul>
+            </div>
+            <p class="score">89.3% <span>536 / 600</span></p>
+          </li>
+          <li>
+            <p class="when">March 2021</p>
+            <div>
+              <h3>Secondary School (Class 10)</h3>
+              <p>Neelan Matriculation Higher Secondary School, Guduvancheri, Tamil Nadu State Board</p>
+            </div>
+            <p class="score">Pass <span>All subjects</span></p>
+          </li>
+        </ol>
+
+        <div class="two">
+          <div>
+            <h3>Achievements</h3>
+            <ul>
+              <li>Finalist, Smart India Hackathon 2025</li>
+              <li>Prizes in Project Expo and Project Presentation at SRM Institute of Science and Technology</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Certifications</h3>
+            <ul>
+              <li>Internet of Things, NPTEL (2026)</li>
+              <li>HTML &amp; CSS Web Development, Udemy (2025)</li>
+              <li>JavaScript Fundamentals, Udemy (2025)</li>
+              <li>IoT and Raspberry Pi workshop, IIT Madras (2024)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="wrap contact">
+        <div>
+          <h2>Let's talk</h2>
+          <p>I am open to System Engineer and software roles. Based in Chennai, India.</p>
+        </div>
+        <div class="contact-links">
+          <a class="button primary" href="mailto:Madhavanm076@gmail.com">Madhavanm076@gmail.com</a>
+          <a class="button" href="https://www.linkedin.com/in/madhavan-v-587907292/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button" href="https://github.com/MADDY808" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© 2026 Madhavan V</p>
+    <a href="#home">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
